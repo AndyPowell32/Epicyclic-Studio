@@ -1,0 +1,6 @@
+{
+  "name": "Epicyclic Studio",
+  "description": "Interactive kinematic simulator and involute tooth visualizer for planetary and epicyclic gear mechanisms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
